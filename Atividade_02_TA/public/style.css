@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+#ui {
+  width: 260px;
+}
+#messages {
+  margin-top: 10px;
+  height: 120px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 6px;
+  font-size: 14px;
+}
+#scoreboard {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  padding: 6px;
+  height: 180px;
+  overflow-y: auto;
+}
+canvas {
+  border: 2px solid #333;
+  background: #f5f5f5;
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Jogo Multiplayer - Aula</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div>
+      <label>Nome: <input id="name" placeholder="Seu nome"></label>
+      <label>Cor: <input id="color" type="color"></label>
+      <button id="joinBtn">Conectar</button>
+    </div>
+    <div id="messages"></div>
+    <div id="scoreboard"></div>
+  </div>
+
+  <canvas id="game" width="800" height="600"></canvas>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
